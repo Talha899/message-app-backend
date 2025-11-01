@@ -1,0 +1,19 @@
+# Copy this file to .env and fill in your values
+
+# OpenAI API Key (REQUIRED)
+OPENAI_API_KEY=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
+
+# MongoDB Connection URI (OPTIONAL - server will run without it)
+MONGODB_URI=mongodb://localhost:27017/chatbot
+# Or for MongoDB Atlas:
+# MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/chatbot
+
+# Server Port
+PORT=3000
+
+# CORS Origin (for mobile app)
+CORS_ORIGIN=*
+
+# Request Timeout (ms)
+REQUEST_TIMEOUT=25000
+

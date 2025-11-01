@@ -1,0 +1,22 @@
+### Test Health Endpoint
+GET http://localhost:3000/health
+
+### Test Create Session
+POST http://localhost:3000/api/chat/session
+Content-Type: application/json
+
+### Test Send Message (replace sessionId with actual ID from above)
+POST http://localhost:3000/api/chat/message
+Content-Type: application/json
+
+{
+  "sessionId": "your-session-id-here",
+  "message": "The mobile app",
+  "context": {
+    "product": null,
+    "issue": null,
+    "urgency": null,
+    "ticketId": null
+  }
+}
+
